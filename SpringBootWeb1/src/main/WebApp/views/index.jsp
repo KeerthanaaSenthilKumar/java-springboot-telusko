@@ -1,0 +1,19 @@
+<%@page language="java" %>
+
+<html>
+    <head>
+        <link rel="stylesheet" type="text/css" href="Style.css">
+    </head>
+    </body>
+        <h2>Telusko Calculator</h2>
+
+         <form action="addAlien">
+                <label for="aid">Enter ID :</label>
+                <input type="text" id="aid" name="aname"><br>
+                <label for="num2">Enter Name :</label>
+                <input type="text" id="aname" name="aname"><br>
+                <input type="submit" value="Submit">
+            </form>
+
+    </body>
+</html>
